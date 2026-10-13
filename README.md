@@ -1,3 +1,10 @@
+> **This sample is out of date.** It ships a vendored copy of an old Mapsted Cordova plugin (SDK 6.0.x) that
+> depends on a Maven repository that no longer exists, so it does not build as-is. Do not use it as a starting point.
+>
+> For the current Cordova / Ionic SDK (26.7.1), use **[MapstedSampleCordovaIonic](https://github.com/MapstedHQ/MapstedSampleCordovaIonic)**
+> and the plugin at [MapstedHQ/mapsted-cordova-plugin](https://github.com/MapstedHQ/mapsted-cordova-plugin), with the
+> [developer guides](https://developer.mapsted.com/mobile-sdk/).
+
 # MatstedCordova
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.11.
